@@ -1,8 +1,8 @@
 # ![🔥](assets/BRedRunning.png) Hey, I'm Diya ![🔥](assets/BRedRunning.png)
 
-🇬🇧 I am Computer Science student based in Alsace, France and am currently looking for an apprenticeship for the 26/27 school year !
+🇬🇧 I am a Computer Science student based in Alsace, France and am currently looking for an internship !
 
-🇫🇷 Je suis étudiant, je prépare un BUT Informatique : Parcours développement d'application en Alsace et je suis actuellement à la recherche d'une alternance pour la rentrée 2026/27 !
+🇫🇷 Je suis étudiant, je prépare un BUT Informatique : Parcours développement d'application en Alsace et je suis actuellement à la recherche d'un stage au plus tard pour Avril 2027 !
 
 ## ![🔍](assets/wide-lens.png) About me
 
